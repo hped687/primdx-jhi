@@ -1,0 +1,23 @@
+# ---- Participant data and proprietary material: never commit ----
+data/
+results/
+config/feature_sets.json
+*.xlsx
+*.xls
+*.csv
+!docs/**/*.csv
+*.joblib
+*.pkl
+*.fastq*
+*.bam
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

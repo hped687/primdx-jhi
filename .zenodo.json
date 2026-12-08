@@ -1,0 +1,24 @@
+{
+  "title": "PrimDx: analysis, training and evaluation code",
+  "upload_type": "software",
+  "description": "Analysis, model-training and evaluation code for 'Clinical Evaluation of PrimDx, a Blood Transcriptomic Classifier for Primary Immunodeficiency' (Journal of Human Immunity). Participant data are available under controlled access from the EGA. Trained model parameters, transcript identities and the production implementation are proprietary to Immunosis Pty Ltd.",
+  "creators": [
+    {
+      "name": "Pedersen, Holly G",
+      "affiliation": "Immunosis Pty Ltd",
+      "orcid": "0009-0009-1605-8825"
+    },
+    {
+      "name": "Saeedizadeh, Narges",
+      "affiliation": "Immunosis Pty Ltd; Deakin University"
+    }
+  ],
+  "keywords": [
+    "primary immunodeficiency",
+    "inborn errors of immunity",
+    "transcriptomics",
+    "RNA-seq",
+    "machine learning",
+    "bronchiectasis"
+  ]
+}

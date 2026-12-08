@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software release."
+title: "PrimDx: analysis, training and evaluation code"
+type: software
+version: "1.0.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/ORGANISATION/primdx-jhi"
+authors:
+  - family-names: Pedersen
+    given-names: Holly G
+    affiliation: Immunosis Pty Ltd
+    orcid: "https://orcid.org/0009-0009-1605-8825"
+  - family-names: Saeedizadeh
+    given-names: Narges
+    affiliation: "Immunosis Pty Ltd; Deakin University"
+preferred-citation:
+  type: article
+  title: "Clinical Evaluation of PrimDx, a Blood Transcriptomic Classifier for Primary Immunodeficiency"
+  journal: "Journal of Human Immunity"
+  year: 2026
+  authors:
+    - family-names: Pedersen
+      given-names: Holly G
+    - family-names: Saeedizadeh
+      given-names: Narges
+    - family-names: Gail
+      given-names: Emma H
+    - family-names: Slade
+      given-names: Charlotte A
+    - family-names: Rees
+      given-names: Megan
+    - family-names: Cole
+      given-names: Theresa
+    - family-names: Scolamiero
+      given-names: Laura
+    - family-names: Spriggs
+      given-names: Kymble
+    - family-names: Margetts
+      given-names: Mai B
+    - family-names: Berger
+      given-names: Melvin
+    - family-names: Chan
+      given-names: Samantha
+    - family-names: Tang
+      given-names: Mimi LK
+    - family-names: Bryant
+      given-names: Vanessa L
+    - family-names: Douglass
+      given-names: Jo A
+    - family-names: Green
+      given-names: Simon P
+    - family-names: Cocks
+      given-names: Benjamin G
