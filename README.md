@@ -55,7 +55,7 @@ Approved researchers receive the files listed below, including `feature_sets.jso
 ### 2. Put the files in place
 
 ```
-data/pid-log2tpm-Emma-Holly.csv        development expression, log2(TPM+1), genes x samples
+data/pid-log2tpm-2.csv                 development expression, log2(TPM+1), genes x samples
 data/metadata.csv                      development metadata (column "Group")
 data/combined_expression.csv           500/600/700-series expression, raw TPM, genes x samples
 data/Blood_Count_and_Drug_Info.xlsx    clinical record workbook (reviewer analyses only)
@@ -70,7 +70,7 @@ From the `scripts/` folder, in this order:
 
 ```bash
 cd scripts
-python primdx_locked_revalidation_with_lasso.py   # primary analysis + LASSO
+python primdx_locked_validation_with_lasso.py   # primary analysis + LASSO
 python primdx_sensitivity_analyses.py             # needed for Figure S2 and Tables S2-S5
 python primdx_reviewer_analyses.py                # clinical-record analyses
 python primdx_publication_figures.py              # Figures 2, 3, S1, S2
@@ -102,7 +102,29 @@ If you use this code, please cite the article above and the archived release (se
 
 ## Licence
 
-`[To be decided by Immunosis; see LICENSE]`
+`MIT License
+
+Copyright (c) 2026 Immunosis Pty Ltd
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+----`
 
 ## Contact
 
