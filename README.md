@@ -2,7 +2,7 @@
 
 Code for the analyses in:
 
-> Pedersen HG, Saeedizadeh N, *et al.* **Clinical Evaluation of PrimDx, a Blood Transcriptomic Classifier for Primary Immunodeficiency.** *Journal of Human Immunity* (2026). DOI: `[to be added]`
+> Pedersen HG, Saeedizadeh N, *et al.* **Clinical Evaluation of PrimDx, a Blood Transcriptomic Classifier for Primary Immunodeficiency.** *Journal of Human Immunity* (2026). DOI: 10.5281/zenodo.24989513
 
 Archived release: `[Zenodo DOI to be added]`
 
